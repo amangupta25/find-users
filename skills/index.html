@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 5 Claude skills everyone is installing</title><meta name="description" content="Five popular Claude skills, what each is best at, and how to install them. By Tiny Brain.">
+<meta name="theme-color" content="#0E0A24"><style>
+@font-face { font-family: Figtree; src: url(../fonts/Figtree-Variable.ttf); font-weight: 300 900; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url(../fonts/InstrumentSerif-Italic.ttf); font-style: italic; font-display: swap; }
+* { box-sizing: border-box; margin: 0; }
+body { background: #0E0A24; color: #fff; font: 500 18px/1.5 Figtree, system-ui, sans-serif; padding: 32px 18px 110px; }
+main { max-width: 680px; margin: 0 auto; }
+header { text-align: center; } header svg { width: 112px; height: auto; }
+h1 { font-size: clamp(38px, 10vw, 60px); line-height: 1; font-weight: 900; letter-spacing: -.03em; margin: 14px 0; text-wrap: balance; }
+h1 i { font: italic 400 1.15em/1 "Instrument Serif", serif; color: #FFD84D; letter-spacing: 0; }
+h2 { font-size: 26px; font-weight: 800; letter-spacing: -.02em; margin: 44px 0 12px; }
+p, li { color: #DDD8F2; } a { color: #FFD84D; } b { color: #fff; }
+ol, ul { padding-left: 24px; } li { margin: 8px 0; } li::marker { color: #FFD84D; font-weight: 800; }
+.btn { display: block; width: 100%; border: 0; border-radius: 18px; background: #FFD84D; color: #0E0A24; font: 800 21px/1.2 Figtree, system-ui, sans-serif; padding: 18px; text-align: center; text-decoration: none; cursor: pointer; }
+.btn.two { background: #1C1640; color: #fff; border: 2px solid #5b4d9e; margin-top: 14px; } .btn:focus-visible, textarea:focus-visible { outline: 4px solid #7C5CFF; outline-offset: 3px; }
+textarea { display: block; width: 100%; height: 340px; margin-top: 14px; background: #F5F3FF; color: #0E0A24; border: 0; border-radius: 18px; padding: 18px; font: 500 16px/1.5 Figtree, system-ui, sans-serif; resize: vertical; }
+pre { background: #1C1640; border-radius: 14px; padding: 14px 16px; overflow-x: auto; font: 15px/1.5 ui-monospace, Menlo, monospace; white-space: pre-wrap; overflow-wrap: anywhere; margin: 10px 0; }
+code { font: .92em ui-monospace, Menlo, monospace; overflow-wrap: anywhere; } footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #342a66; font-size: 15px; } footer p { color: #B6AFD6; }
+
+.sk { background: #1C1640; border: 2px solid #342a66; border-radius: 22px; padding: 22px 20px 18px; margin-top: 18px; position: relative; } .sk .n { position: absolute; right: 18px; top: 14px; font-weight: 900; font-size: 34px; color: #FFD84D; }
+.sk h2 { margin: 0 0 4px; } .by { font-size: 15px; color: #B6AFD6; margin-bottom: 10px; } .tip { font-size: 15px; color: #B6AFD6; }
+</style></head><body><main>
+<header><h1>The 5 Claude skills <i>everyone is installing</i></h1><p>From the most-installed skills on skills.sh, 17 Dec 2026. Start with #1.</p></header>
+<h2>How to install</h2><ol><li>These commands are for <b>Claude Code</b>. Paste one into your terminal, then start a new session.</li><li>In the <b>Claude app</b>, download the skill&rsquo;s folder from its GitHub page, zip it, and upload it under Customize, then Skills.</li><li>Ask Claude to show you a skill before it installs it, and stick to well-known makers. Skills can run code on your computer.</li></ol>
+<section class="sk"><div class="n">#5</div><h2>Skill Creator</h2><p class="by">by Anthropic, the company behind Claude &middot; 464K installs</p><p>Explain a task once and it turns it into a skill you can reuse. You never re-explain it again.</p><pre>npx skills add https://github.com/anthropics/skills --skill skill-creator</pre></section><section class="sk"><div class="n">#4</div><h2>Caveman</h2><p class="by">by Julius Brussee &middot; 127K stars on GitHub</p><p>Claude answers like a caveman: same answer, far fewer words. Its maker measured Claude Code sessions 43% cheaper with the full Caveman install; the skill on its own saves less (JetBrains measured about 8.5%).</p><pre>npx skills add https://github.com/juliusbrussee/caveman --skill caveman</pre><p class="tip">Say &ldquo;caveman mode&rdquo; to switch it on, &ldquo;normal mode&rdquo; to switch it off.</p></section><section class="sk"><div class="n">#3</div><h2>Frontend Design</h2><p class="by">by Anthropic &middot; 1.3M installs</p><p>Stops Claude&rsquo;s websites and apps from looking like every other AI website: bolder fonts, colours and layouts.</p><pre>npx skills add https://github.com/anthropics/skills --skill frontend-design</pre></section><section class="sk"><div class="n">#2</div><h2>Grill Me</h2><p class="by">by Matt Pocock, the TypeScript teacher &middot; 350K stars on GitHub</p><p>Claude questions your plan, one question at a time with its suggested answer, until there are no holes. Works for non-coding plans too.</p><pre>npx skills add https://github.com/mattpocock/skills --skill grill-me</pre><p class="tip">If Claude says the grilling skill is missing, also run the same command with <code>--skill grilling</code>.</p></section><section class="sk"><div class="n">#1</div><h2>Find Skills</h2><p class="by">by Vercel, the company behind Next.js &middot; 4.8M installs, #1 on skills.sh</p><p>Say what you want to do, and it finds the best skill for it. Start with this one.</p><pre>npx skills add https://github.com/vercel-labs/skills --skill find-skills</pre></section>
+<footer><p>Install counts are skills.sh&rsquo;s own numbers on 17 Dec 2026. Stars are from GitHub on the same day. Made by <a href="https://www.instagram.com/tiny.brain.ai/">@tiny.brain.ai</a>.</p><p>Not made by or connected to Anthropic, Vercel or any skill maker. See also: <a href="../">Find Users, our free workflow</a>.</p></footer>
+</main></body></html>
